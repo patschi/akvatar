@@ -24,7 +24,7 @@ dependencies = [
     "PyYAML==6.0.4",
     "gunicorn==27.0.1",
     "croniter==7.0.0",
-    "cryptography==50.0.2",
+    "cryptography==51.0.1",
     "sentry-sdk[flask]==3.0.2",
     "h2==4.4.1",
 ]
